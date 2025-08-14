@@ -1,0 +1,57 @@
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.deps.json
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskMana.03078404.Up2Date
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\refint\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\obj\Debug\net9.0\ref\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\refint\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.deps.json
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\TaskMana.03078404.Up2Date
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.Business\obj\Debug\net9.0\ref\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.deps.json
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.DTO.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskMana.03078404.Up2Date
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\refint\TaskManager.Business.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\TaskManager.Business.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.Business\obj\Debug\net9.0\ref\TaskManager.Business.dll

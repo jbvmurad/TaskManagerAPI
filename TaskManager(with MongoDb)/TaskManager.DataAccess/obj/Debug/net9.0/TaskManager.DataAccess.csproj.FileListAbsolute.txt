@@ -1,0 +1,51 @@
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.deps.json
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.runtimeconfig.json
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskMana.388921B7.Up2Date
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\refint\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.genruntimeconfig.cache
+C:\Users\Murad\Desktop\TaskManager\TaskManager\TaskManager.DataAccess\obj\Debug\net9.0\ref\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\refint\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.deps.json
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.runtimeconfig.json
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskMana.388921B7.Up2Date
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.genruntimeconfig.cache
+C:\Users\Murad\Desktop\TaskManager - Copy\TaskManager1\TaskManager.DataAccess\obj\Debug\net9.0\ref\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.deps.json
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.runtimeconfig.json
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\bin\Debug\net9.0\TaskManager.Entity.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.AssemblyInfo.cs
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskMana.388921B7.Up2Date
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\refint\TaskManager.DataAccess.dll
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.pdb
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\TaskManager.DataAccess.genruntimeconfig.cache
+C:\Users\Murad\Desktop\TaskManager with MongoDB\TaskManager(with MongoDb)\TaskManager.DataAccess\obj\Debug\net9.0\ref\TaskManager.DataAccess.dll
